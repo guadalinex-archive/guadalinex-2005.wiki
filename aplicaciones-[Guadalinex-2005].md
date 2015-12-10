@@ -1,6 +1,6 @@
 Las aplicaciones que se incluirán en Guadalinex 2005 serán básicamente las mismas que ya tenemos en Guadalinex 2004. Todas se actualizarán a las versiones disponibles en Ubuntu [[https:*wiki.ubuntu.com/BreezyBadger|Breezy Badger]]
 
-[[Lista de Aplicaciones]]
+[Lista de Aplicaciones]( https://github.com/junta-de-andalucia/guadalinex-2005/wiki/lista_de_aplicaciones-%5BGuadalinex-2005%5D)
 
  Debatir 
 ===
