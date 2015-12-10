@@ -20,7 +20,7 @@ Hemos decidido dividir el desarrollo en:
     * [Aplicaciones](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/aplicaciones-%5BGuadalinex-2005%5D)
     * [Aplicaciones para la Versión Mini](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/aplicacionesMini-%5BGuadalinex-2005%5D)
 
-  * [[Configuración de la Distribución]]
+  * [Configuración de la Distribución](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/configuracion_de_la_distribucion-%5BGuadalinex-2005%5D)
 
   * [[Sistema de Detección de Hardware]]
 
