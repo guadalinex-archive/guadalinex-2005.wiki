@@ -11,7 +11,7 @@ Tenemos que concretar:
  * Archivos de ejemplo
 
 
-(añadir las cuestiones a debatir en las [[Listas de Distribución]])
+(añadir las cuestiones a debatir en las [Listas de Distribución] (https://github.com/junta-de-andalucia/guadalinex-2005/wiki/listas_de_distribucion-%5BGuadalinex-2005%5D))
 
  Conclusiones 
 ===
