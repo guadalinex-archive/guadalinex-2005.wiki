@@ -17,8 +17,8 @@ Hemos decidido dividir el desarrollo en:
      * [Generación de Live] (https://github.com/junta-de-andalucia/guadalinex-2005/wiki/generacion_de_live-%5BGuadalinex-2005%5D)
      * [Generación de No-Live] (https://github.com/junta-de-andalucia/guadalinex-2005/wiki/generacion_de_no-live-%5BGuadalinex-2005%5D)
   * Selección de Aplicaciones:
-    * [[Aplicaciones]]
-    * [[Aplicaciones para la Versión Mini]]
+    * [Aplicaciones](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/aplicaciones-%5BGuadalinex-2005%5D)
+    * [Aplicaciones para la Versión Mini](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/aplicacionesMini-%5BGuadalinex-2005%5D)
 
   * [[Configuración de la Distribución]]
 
