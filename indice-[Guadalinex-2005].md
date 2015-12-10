@@ -1,6 +1,6 @@
 {{ guadaflamenco02small.gif}}
 
-Bienvenido a la web del proyecto de desarrollo de '''Guadalinex 2005''', '''CODENAME: [[FLAMENCO]]'''
+Bienvenido a la web del proyecto de desarrollo de '''Guadalinex 2005''', '''CODENAME: [FLAMENCO] (https://github.com/junta-de-andalucia/guadalinex-2005/wiki/flamenco-%5BGuadalinex-2005%5D)'''
 
 En estas páginas resumiremos los avances del proyecto, así como los temas que hay que concretar para esta nueva versión de Guadalinex.
 
