@@ -6,7 +6,8 @@ En estas páginas resumiremos los avances del proyecto, así como los temas que 
 
 Hemos decidido dividir el desarrollo en:
 
-====== Tareas ======
+ Tareas 
+=
 
   * Instaladores:
      * [[Instalador Live]]
@@ -32,4 +33,3 @@ Hemos decidido dividir el desarrollo en:
     * [[Usabilidad]]
     * [[Frases sobre el Software Libre y Guadalinex]]
     * [[Archivos de Ejemplo]]
-![](D:\codigoMigrado\GUADALINEX_2005\guadaflamenco02small.gif)![](D:\codigoMigrado\GUADALINEX_2005\guadaflamenco02small.gif)![](guadaflamenco02small.gif)
