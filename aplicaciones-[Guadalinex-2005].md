@@ -10,7 +10,7 @@ Las aplicaciones que se incluirán en Guadalinex 2005 serán básicamente las mi
    * Actualizador de archivos volátiles (ver [[http:*volatile.debian.net/|Debian Volatile]]), pero orientado a configuración de hardware.
    * Detector de particiones (por si se crea una partición con otro sistema operativo cuando Guadalinex ya está instalado)
 
-(el debate se desarrolla en las [[Listas de Distribución]])
+(el debate se desarrolla en las [Listas de Distribución](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/listas_de_distribucion-%5BGuadalinex-2005%5D))
 
  Conclusiones 
 ===
