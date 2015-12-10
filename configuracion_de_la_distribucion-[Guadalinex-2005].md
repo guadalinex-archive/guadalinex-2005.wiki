@@ -56,4 +56,4 @@ Los iconos disponibles en el escritorio serán los mismos de la Guadalinex 2004 
    * ''/etc/gconf/gconf.xml.defaults/apps/metacity/global_keybindings/''
 
  * Adaptar los [tipos mime](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/tipos_mime-%5BGuadalinex-2005%5D) (preguntar en forja-distro qué aplicaciones son las preferidas para modificar la prioridad en los .desktop y mimes)
-   * Leer [[como_manejar_mimes]]
+   * Leer [como_manejar_mimes](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/como_manejar_mimes-%5BGuadalinex-2005%5D)
