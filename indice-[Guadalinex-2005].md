@@ -10,7 +10,7 @@ Hemos decidido dividir el desarrollo en:
 =
 
   * Instaladores:
-     * [[Instalador Live]]
+     * [Instalador Live](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/instalador_live-%5Bguadalinex-2005%5D)
      * [[Instalador No-Live]]
      * [[Clonador en Red]]
   * Generación de discos:
