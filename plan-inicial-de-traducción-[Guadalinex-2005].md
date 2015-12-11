@@ -1,7 +1,7 @@
 
 Vamos a intentar que todas las aplicaciones estén en español. Es posible que haya que traducir alguna o mejorar alguna traducción. Las piezas de *software* que no plantean ninguna duda (porque sabemos desde el principio que están perfectamente *localizadas* en español) **no** se listan aquí.
 
-Los trabajos de traducción se hacen principalmente en [https:*launchpad.ubuntu.com/rosetta | Rosetta](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/https:*launchpad.ubuntu.com/rosetta_|_Rosetta-%5BGuadalinex-2005%5D). Para aprender más acerca de qué es Rosetta y cómo cualquiera puede ayudar a traducir las aplicaciones de Guadalinex 2005 al español, puede leer esta [ como_colaborar_en_la_traducción | breve receta.]
+Los trabajos de traducción se hacen principalmente en  [Rosetta](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/https:*launchpad.ubuntu.com/rosetta_|_Rosetta-%5BGuadalinex-2005%5D). Para aprender más acerca de qué es Rosetta y cómo cualquiera puede ayudar a traducir las aplicaciones de Guadalinex 2005 al español, puede leer esta [ como_colaborar_en_la_traducción | breve receta.]
 
  Paquetes 
 =
