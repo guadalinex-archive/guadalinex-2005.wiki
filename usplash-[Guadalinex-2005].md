@@ -1,0 +1,1 @@
+{{guadalinex-v3-usplash-02.jpg}}
