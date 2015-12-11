@@ -1,7 +1,7 @@
  Aviso 
 =
 Se ha habilitado una nueva página del wiki con información sobre cómo se puede ayudar a la recogida de información sobre dispositivos para Hermes.
-Puede verla en [Recogida de información para Hermes](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/Recogida_de_información_para_Hermes-%5BGuadalinex-2005%5D) .
+Puede verla en [Recogida de información para Hermes](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/recogida_de_informacion_para_Hermes-%5BGuadalinex-2005%5D) .
 
 *Hermes* es el notificador y detector de cambios en el hardware (alto nivel). Se están definiendo/implementando las
 especificaciones del diseño que llevará tanto el notificador (''hermes-notifier.py'') como el detector de hardware
