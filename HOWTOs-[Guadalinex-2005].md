@@ -1,0 +1,1 @@
+Manuales cortos y específicos. * [[Cómo crear un parche]] -- ''carlospc'' * [[Cómo colaborar en la traducción | Cómo colaborar en la traducción al español]] -- ''antonio'' * [[como_sistema_generacion_ubuntu | Cómo preparar el sistema de generacion de ubuntu]] -- ''carlospc'' * [[Cómo funciona sudo]] -- ''carlospc'' * [[Cómo generar imagen rle]] -- ''carlospc'' 
