@@ -24,12 +24,12 @@ Hemos decidido dividir el desarrollo en:
 
   * [Sistema de Detección de Hardware](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/sistema_de_deteccion_de_hardware-%5BGuadalinex-2005%5D)
 
-  * [[Aspecto Gráfico]]
+  * [Aspecto Gráfico](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/aspecto_grafico-%5BGuadalinex-2005%5D)
 
   * Documentación:
-    * [[Guías]]
-    * [[Traducciones]]
-    * [[HOWTOs]]
-    * [[Usabilidad]]
-    * [[Frases sobre el Software Libre y Guadalinex]]
-    * [[Archivos de Ejemplo]]
+    * [[Guías](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/guias-%5BGuadalinex-2005%5D)
+    * [[Traducciones](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/Traducciones-%5BGuadalinex-2005%5D)
+    * [[HOWTOs](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/HOWTOs-%5BGuadalinex-2005%5D)
+    * [[Usabilidad](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/Usabilidad-%5BGuadalinex-2005%5D)
+    * [[Frases sobre el Software Libre y Guadalinex](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/Frases_sobre_el_Software_Libre_y_Guadalinex-%5BGuadalinex-2005%5D)
+    * [[Archivos de Ejemplo](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/Archivos_de_ejemplo-%5BGuadalinex-2005%5D)
