@@ -1,5 +1,5 @@
 
-*Nota:** puede ver también el [plan inicial de traducción](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/plan-inicial-de-traducci%C3%B3n-%5BGuadalinex-2005%5D)].
+*Nota:** puede ver también el [plan inicial de traducción](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/plan-inicial-de-traducci%C3%B3n-%5BGuadalinex-2005%5D).
 
 | Programa | Paquete | Para qué sirve | En *Flamenco* | *L10n* al español | *Ticket* |
 |---|---|---|---|---|---|
