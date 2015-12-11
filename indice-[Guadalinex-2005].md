@@ -22,7 +22,7 @@ Hemos decidido dividir el desarrollo en:
 
   * [Configuración de la Distribución](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/configuracion_de_la_distribucion-%5BGuadalinex-2005%5D)
 
-  * [[Sistema de Detección de Hardware]]
+  * [Sistema de Detección de Hardware](https://github.com/junta-de-andalucia/guadalinex-2005/wiki/sistema_de_deteccion_de_hardware-%5BGuadalinex-2005%5D)
 
   * [[Aspecto Gráfico]]
 
