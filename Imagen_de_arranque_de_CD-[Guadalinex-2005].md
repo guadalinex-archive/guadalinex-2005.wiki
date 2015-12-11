@@ -1,0 +1,1 @@
+{{guadalinex_v3_isolinux.ppm}}
