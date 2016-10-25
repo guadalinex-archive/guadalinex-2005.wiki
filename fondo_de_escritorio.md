@@ -1,0 +1,1 @@
+<a href="https://github.com/guadalinex-archive/guadalinex-2005/wiki/media/guadalinex-v3-bg-02.jpg" class="media" title="guadalinex-v3-bg-02.jpg"><img src="https://github.com/guadalinex-archive/guadalinex-2005/wiki/media/guadalinex-v3-bg-02.jpg" title="guadalinex-v3-bg-02.jpg" alt="guadalinex-v3-bg-02.jpg" class="media" /></a>
